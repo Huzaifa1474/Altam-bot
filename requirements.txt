@@ -1,0 +1,6 @@
+gTTS==2.4.0
+pydub==0.25.1
+PyInstaller>=6.0.0
+pyttsx3
+edge-tts
+audioop-lts
